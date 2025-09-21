@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349292080131",
+    "project_id": "real-estate-property-app-2a173",
+    "storage_bucket": "real-estate-property-app-2a173.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349292080131:android:54a23eb56551ebee0bf236",
+        "android_client_info": {
+          "package_name": "com.example.real_estate_property_mangement_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL-kwBUR-So5VXl2TjdQTE_fpKUN9Pddg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
